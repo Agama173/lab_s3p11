@@ -1,5 +1,6 @@
 #include <iostream>
 #include "transport.h"
+#include <clocale>
 using namespace std;
 
 int main() {
